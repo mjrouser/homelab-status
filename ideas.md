@@ -7,6 +7,21 @@ Updated collaboratively with Claude. Add anything — half-formed is fine.
 
 <!-- IDEAS GO HERE -->
 
+## Skylight: Aircraft Projected on the Ceiling
+*Added: 2026-11-13*
+
+Project the aircraft passing overhead onto a ceiling in real time, fed by a cheap RTL-SDR radio decoding ADS-B. Also draws a live sky layer (sun, moon, stars, ISS) and labels each plane with airline, type, and destination. Repo: https://github.com/cpaczek/skylight (build guide: skylightceiling.com/build).
+
+**Likely approach:** RTL-SDR dongle + antenna on a Raspberry Pi (could live alongside the existing Pis), plus a ceiling-pointed projector; tune from a phone.
+
+**Key unknown:** whether we have a projector and a spot to aim it at the ceiling, and ADS-B reception from here (Detroit area, so DTW traffic should be plentiful).
+
+**First step:** read the build guide and price out the RTL-SDR + antenna.
+
+**Status:** Future / not started.
+
+---
+
 ## Living Room Picture-Rail LEDs
 *Added: 2026-10-26*
 
