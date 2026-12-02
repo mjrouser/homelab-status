@@ -243,7 +243,7 @@
 
   <header>
     <h1>Homelab status</h1>
-    <time datetime="2026-11-03">2026-11-03</time>
+    <time datetime="2026-12-01">2026-12-01</time>
   </header>
 
   <!-- ======================================================
@@ -346,7 +346,7 @@
 
     <div class="card">
       <div class="card-top">
-        <span class="card-title">Claude Code Remote Control — MacBook + Mac Mini</span>
+        <span class="card-title">Claude Code Remote Control — MacBook + Mac Mini + M4</span>
         <span class="badge badge-live">Live</span>
       </div>
       <div class="check-row">
@@ -357,8 +357,10 @@
         <div class="check-item"><span class="check-dot"></span>Second Mini agent added 2026-10-25 so <code>life-dashboard</code> keeps its own git-aware picker entry (health check watches it as <code>mini-dash</code>; both Mini agents auto-restart)</div>
         <div class="check-item"><span class="check-dot"></span>Health check fixed 2026-10-25: crash loops now read as FLAPPING instead of alternating DOWN/RECOVERED (hid the Sep 24–Oct 10 logout loop)</div>
         <div class="check-item"><span class="check-dot"></span>Login alerts: health check reports NEEDS_LOGIN; a Claude Code mod toasts on session start and each prompt; <code>claude-login</code> restarts every agent on the machine</div>
+        <div class="check-item"><span class="check-dot"></span>MacBook logout fixed 2026-12-01 (out ~3 h, ~380 restarts); first <code>claude-login</code> went to the Mini by mistake over SSH — check <code>hostname</code> first</div>
+        <div class="check-item"><span class="check-dot"></span>Mac Mini M4 added 2026-12-01: serves <code>~/repos</code> (<code>repos / Mac-Mini-m4</code>), health target <code>m4</code>, toast label; new one-time "Enable Remote Control?" prompt answered by hand (dotfiles#7)</div>
       </div>
-      <p class="card-next"><strong>Next:</strong> Ongoing — if a sign-in prompt recurs, run <code>claude-login</code> on the Mini and check its err.log first</p>
+      <p class="card-next"><strong>Next:</strong> Confirm <code>repos / Mac-Mini-m4</code> shows in the phone picker, then reboot the M4 once to confirm its agent auto-starts</p>
       <div class="pill-row">
         <span class="pill">launchd</span>
         <span class="pill">keychain</span>
