@@ -7,6 +7,13 @@ Updated collaboratively with Claude. Add anything — half-formed is fine.
 
 <!-- IDEAS GO HERE -->
 
+## WAN Redundancy — Backup Internet on WAN2
+*Added: 2026-12-08*
+
+Add a second internet line on the Cloud Gateway Fiber's unused WAN2 port (eth6), so the house stays online when AT&T drops. WAN2 already has failover health monitors configured (they show 0% today because nothing is plugged in), so most of the gateway setup is done.
+
+**Options to compare:** cellular hotspot or modem (cheapest), UniFi 5G Backup (native integration), Starlink (highest cost, independent of the ground network).
+
 ## Skylight: Aircraft Projected on the Ceiling
 *Added: 2026-11-13*
 
