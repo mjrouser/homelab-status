@@ -243,7 +243,7 @@
 
   <header>
     <h1>Homelab status</h1>
-    <time datetime="2026-12-03">2026-12-03</time>
+    <time datetime="2026-12-08">2026-12-08</time>
   </header>
 
   <!-- ======================================================
@@ -395,6 +395,25 @@
        ====================================================== -->
   <section class="section" id="section-ready">
     <div class="section-label">Ready — no blockers</div>
+
+    <div class="card">
+      <div class="card-top">
+        <span class="card-title">UniFi MCP — Claude reads the network (read-only)</span>
+        <span class="badge badge-ready">Ready</span>
+      </div>
+      <div class="check-row">
+        <div class="check-item"><span class="check-dot"></span>Surveyed options 2026-12-08: no official Ubiquiti MCP; picked sirkirby/unifi-mcp over enuno/unifi-mcp-server (4 fixed advisories = working disclosure; preview-then-confirm writes)</div>
+        <div class="check-item"><span class="check-dot"></span>Local-only UniFi account <code>unifi-mcp</code>: Network View only, Management &amp; Protect None</div>
+        <div class="check-item"><span class="check-dot"></span>Password in macOS Keychain (service <code>unifi-mcp</code>), read via <code>password_command</code></div>
+        <div class="check-item"><span class="check-dot"></span>uv via Astral installer (Homebrew has no Intel bottles on this macOS)</div>
+        <div class="check-item"><span class="check-dot"></span>Plugin <code>unifi-network</code> installed on MacBook: host 192.168.1.1, create/update/delete off, cert pinned (expires 2027-08-23 — re-pin then)</div>
+      </div>
+      <p class="card-next"><strong>Next:</strong> New Claude Code session → ask for a network health check to confirm it connects</p>
+      <div class="pill-row">
+        <span class="pill">unifi</span>
+        <span class="pill">mcp</span>
+      </div>
+    </div>
 
     <div class="card">
       <div class="card-top">
