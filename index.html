@@ -243,7 +243,7 @@
 
   <header>
     <h1>Homelab status</h1>
-    <time datetime="2026-12-08">2026-12-08</time>
+    <time datetime="2026-12-09">2026-12-09</time>
   </header>
 
   <!-- ======================================================
@@ -407,11 +407,28 @@
         <div class="check-item"><span class="check-dot"></span>Password in macOS Keychain (service <code>unifi-mcp</code>), read via <code>password_command</code></div>
         <div class="check-item"><span class="check-dot"></span>uv via Astral installer (Homebrew has no Intel bottles on this macOS)</div>
         <div class="check-item"><span class="check-dot"></span>Plugin <code>unifi-network</code> installed on MacBook: host 192.168.1.1, create/update/delete off, cert pinned (expires 2027-08-23 — re-pin then)</div>
+        <div class="check-item"><span class="check-dot"></span>Connection confirmed 2026-12-08 — first real job: diagnosing the Nest Audio stereo pair</div>
       </div>
-      <p class="card-next"><strong>Next:</strong> New Claude Code session → ask for a network health check to confirm it connects</p>
+      <p class="card-next"><strong>Next:</strong> Ask for a full network health check (unifi-network:network-health-check skill)</p>
       <div class="pill-row">
         <span class="pill">unifi</span>
         <span class="pill">mcp</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <span class="card-title">Bedroom Nest Audio stereo pair — one speaker drops</span>
+        <span class="badge badge-ready">Testing</span>
+      </div>
+      <div class="check-row">
+        <div class="check-item"><span class="check-dot"></span>Diagnosed via UniFi MCP 2026-12-08: left speaker (…a9:35) drops off WiFi in bursts; right (…57:f0) stable. Signal fine on both (~−50 dBm)</div>
+        <div class="check-item"><span class="check-dot"></span>Swap test started 2026-12-09 8:36 PM: units swapped, power adapters left in place</div>
+      </div>
+      <p class="card-next"><strong>Next:</strong> After the next burst (or 2026-12-10), say "check the Nest Audios" — if …a9:35 still drops it's the speaker (factory reset + re-pair); if …57:f0 starts dropping it's the adapter/outlet</p>
+      <div class="pill-row">
+        <span class="pill">unifi</span>
+        <span class="pill">google home</span>
       </div>
     </div>
 
