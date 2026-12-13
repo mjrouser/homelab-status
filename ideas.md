@@ -30,7 +30,16 @@ Add fresh ideas here; triage moves them into a section below.
 
 **Done 2026-12-12 (late):** Mac-Mini-New Wi-Fi off, wired only now. U6 LR 2.4 GHz set to Medium (26 → 17 dBm); all 8 Meross plugs stayed online. nanoHD 5 GHz move skipped for now: low benefit (U6 LR 5 GHz only ~17% busy; its retries more likely come from the doorbell at −76 dBm).
 
-**Status:** Still open: recheck 2.4 GHz load 2026-12-13, then U7 Lite 2.4 GHz to Medium; remount the U7 Lite off the floor; maybe Minimum Data Rate on 2.4 GHz after the remount; nanoHD 5 GHz optional.
+**Recheck 2026-12-13 (10:00 ET, automated, read-only):**
+- U7 Lite 2.4 GHz ch 1 still the hot spot: 75% busy (was 79%), 10 clients (was 13), retries down to ~17% (2737/16584, was ~37%).
+- U6 LR 2.4 GHz at Medium is healthy: 32% busy, 3 clients, satisfaction 98, ~0 retries. Its 5 GHz retries are high (~46%, 3549/7746; doorbell −77 dBm), satisfaction 90.
+- Meross: 7 of 8 online. MER SP Mantle Light dropped at 09:59 ET after 11h 40m on the U7 Lite at −55 dBm, a single drop, not a pattern. Meross Smart Garage still weak (−79 dBm on U7 Lite). No IoT device flapping overnight; Nest Audios one blip each.
+- Mac-Mini-New wired only (192.168.1.225); old Wi-Fi MAC gone (left IoT Wi-Fi 22:39 ET).
+- No alarms, no AP reboots (U7 Pro/Lite uptime matches the firmware update). Only channel change: nanoHD 2.4 GHz 6 → 11 at 22:24 ET, the planned one.
+- MacBookPro .228 now on 5 GHz (ch 60, −57) instead of 2.4.
+- Noisy: iPhone 5d:6d had 34 disconnects + 18 roams, bouncing to 6 GHz on the U7 Pro at −81 to −89 dBm.
+
+**Status:** Still open: U7 Lite 2.4 GHz to Medium (recommended after this recheck; watch the garage opener); remount the U7 Lite off the floor; maybe Minimum Data Rate on 2.4 GHz after the remount; nanoHD 5 GHz optional; check Mantle Light comes back.
 
 ---
 
