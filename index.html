@@ -243,7 +243,7 @@
 
   <header>
     <h1>Homelab status</h1>
-    <time datetime="2026-12-10">2026-12-10</time>
+    <time datetime="2026-12-12">2026-12-12</time>
   </header>
 
   <!-- ======================================================
@@ -276,10 +276,18 @@
         <a class="pill" href="https://github.com/mjrouser/deadbox" target="_blank">github.com/mjrouser/deadbox</a>
       </div>
     </div>
+  </section>
+
+  <!-- ======================================================
+       SECTION 2: Live and healthy
+       ====================================================== -->
+  <section class="section" id="section-live">
+    <div class="section-label">Live — healthy</div>
+
     <div class="card">
       <div class="card-top">
         <span class="card-title">Halloween Eye Windows</span>
-        <span class="badge badge-deadline">Active</span>
+        <span class="badge badge-live">Done</span>
       </div>
       <div class="check-row">
         <div class="check-item"><span class="check-dot"></span>Design + plan written; show code done (Tasks 1–7: renderer, stage, poses, director, show page)</div>
@@ -288,9 +296,9 @@
         <div class="check-item"><span class="check-dot"></span>Week-1 spike passed: XWayland places one kiosk window per monitor, screenX self-detects LEFT/RIGHT, ~1–2% CPU</div>
         <div class="check-item"><span class="check-dot"></span>Task 9: stdlib show server (serve.py) — serves page, validated config writes, 12 tests</div>
         <div class="check-item"><span class="check-dot"></span>Task 10: config client — style changes switch both eyes on the same frame (verified on the Pi)</div>
+        <div class="check-item"><span class="check-dot"></span>Ran for Halloween, Sat 2026-10-31</div>
       </div>
-      <p class="card-next"><strong>Next:</strong> Task 11 — phone control page. Reboot/power-cycle test deferred to Task 12 (autostart)</p>
-      <p class="deadline-note">Halloween: Sat 2026-10-31</p>
+      <p class="card-next"><strong>Next:</strong> Nothing until next October. Pi 5 returned for Home Assistant; motion reactivity (camera) is the growth path for 2027</p>
       <div class="pill-row">
         <span class="pill">Pi 5</span>
         <span class="pill">2× MSI MP225</span>
@@ -298,13 +306,6 @@
         <span class="pill">~/repos/halloween-eyes</span>
       </div>
     </div>
-  </section>
-
-  <!-- ======================================================
-       SECTION 2: Live and healthy
-       ====================================================== -->
-  <section class="section" id="section-live">
-    <div class="section-label">Live — healthy</div>
 
     <div class="card">
       <div class="card-top">
@@ -396,6 +397,19 @@
        ====================================================== -->
   <section class="section" id="section-ready">
     <div class="section-label">Ready — no blockers</div>
+
+    <div class="card">
+      <div class="card-top">
+        <span class="card-title">Home Assistant on Pi 5</span>
+        <span class="badge badge-ready">Ready</span>
+      </div>
+      <p class="card-next"><strong>Next:</strong> Flash HA OS to Pi 5, add Zigbee/Z-wave USB dongle — Pi 5 is back from Halloween Eyes</p>
+      <div class="pill-row">
+        <span class="pill">Pi 5</span>
+        <span class="pill">HA OS (not Docker)</span>
+        <span class="pill">replaces Aqara + Meross + Nest</span>
+      </div>
+    </div>
 
     <div class="card">
       <div class="card-top">
@@ -509,18 +523,6 @@
   <section class="section" id="section-queued">
     <div class="section-label">Queued — not started</div>
 
-    <div class="card">
-      <div class="card-top">
-        <span class="card-title">Home Assistant on Pi 5</span>
-        <span class="badge badge-queued">Queued</span>
-      </div>
-      <p class="card-next"><strong>Next:</strong> Flash HA OS to Pi 5, add Zigbee/Z-wave USB dongle — Pi 5 on loan to Halloween Eyes until November</p>
-      <div class="pill-row">
-        <span class="pill">Pi 5</span>
-        <span class="pill">HA OS (not Docker)</span>
-        <span class="pill">replaces Aqara + Meross + Nest</span>
-      </div>
-    </div>
 
     <div class="card">
       <div class="card-top">
