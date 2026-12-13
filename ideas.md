@@ -16,7 +16,7 @@ Add fresh ideas here; triage moves them into a section below.
 
 **U7 Lite is lying on the floor** in the primary bedroom corner. It's built for ceiling mounting, so on the floor it points up, away from the doorbell below and the nanoHD in the basement. The nanoHD hears it at only −80 dBm, which is what triggers UniFi's "AP Deployment Density" warning. Getting it onto a ceiling, wall or high shelf is the biggest coverage fix.
 
-**2.4 GHz channel 6 is 72–74% busy** on both the U6 LR and the U7 Pro, and the U6 LR's 2.4 GHz channel picker is greyed out in the UniFi app (cause unknown, maybe a site-wide channel setting). Worth finding out why it's locked and spreading the APs across channels 1/6/11.
+**2.4 GHz channel 6 is 72–74% busy** on both the U6 LR and the U7 Pro, Cause: the site-wide **IoT Optimization → "Lock 2.4 GHz to Channel 6 (All APs)"** setting is on, which also greys out each AP's 2.4 GHz channel picker. Oddly, the U7 Lite still reports channel 1. Option: turn the lock off and give each AP a fixed channel from 1/6/11 (fixed, not Auto, so IoT devices aren't moved around). Moves ~20 IoT devices at once, so do it on a day with energy and check the Meross plugs reconnect. First find out why the lock was turned on.
 
 **Status:** Observation from the 2026-12-12 session.
 
