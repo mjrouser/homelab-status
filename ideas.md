@@ -18,9 +18,9 @@ Add fresh ideas here; triage moves them into a section below.
 
 **2.4 GHz channel 6 is 72–74% busy** on both the U6 LR and the U7 Pro, Cause: the site-wide **IoT Optimization → "Lock 2.4 GHz to Channel 6 (All APs)"** setting is on, which also greys out each AP's 2.4 GHz channel picker. Oddly, the U7 Lite still reports channel 1. Option: turn the lock off and give each AP a fixed channel from 1/6/11 (fixed, not Auto, so IoT devices aren't moved around). Moves ~20 IoT devices at once, so do it on a day with energy and check the Meross plugs reconnect. Why it was on: no specific reason, turned on hoping it would help some IoT trouble (stated by Matt, 2026-12-12). Draft layout: U6 LR 6, U7 Pro 11, U7 Lite 1, nanoHD 11, Flex HD 1 (outside on the west wall, ~12–15 ft up; shares ch 1 only with the U7 Lite at the opposite, east end). Afterwards, recheck the Meross retry storms and IoT VLAN reply loss: crowded ch 6 may have been feeding both.
 
-**Done 2026-12-12 (evening):** lock switched off. U6 LR 6, U7 Pro 11, U7 Lite 1 confirmed. nanoHD and Flex HD were left on Auto (landed on 6 and 1); setting the nanoHD to 11 is the remaining step. All 8 Meross plugs reconnected. Noticed the nanoHD's 5 GHz radio is disabled (reason unknown).
+**Done 2026-12-12 (evening):** lock switched off. U6 LR 6, U7 Pro 11, U7 Lite 1 confirmed. nanoHD then fixed to 11 and Flex HD to 1, so all five are on fixed channels. All 8 Meross plugs reconnected. The nanoHD's 5 GHz radio was disabled earlier and is now back on Auto.
 
-**Status:** Mostly done; U7 Lite remount still open.
+**Status:** Channels done. Still open: remount the U7 Lite off the floor; maybe Minimum Data Rate on 2.4 GHz after that.
 
 ---
 
