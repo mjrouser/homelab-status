@@ -28,7 +28,9 @@ Add fresh ideas here; triage moves them into a section below.
 - Mac-Mini-New is wired (192.168.1.225) **and** on the IoT Wi-Fi (192.168.16.252), which bridges main LAN and IoT VLAN. Turn its Wi-Fi off.
 - Trunk Switch (US16P150) has a firmware update waiting. Do it at a quiet time: every wired device and AP blips.
 
-**Status:** Channels done. Still open: Mac-Mini-New Wi-Fi off; remount the U7 Lite off the floor; pin nanoHD 5 GHz; maybe Minimum Data Rate on 2.4 GHz after the remount.
+**Done 2026-12-12 (late):** Mac-Mini-New Wi-Fi off, wired only now. U6 LR 2.4 GHz set to Medium (26 → 17 dBm); all 8 Meross plugs stayed online. nanoHD 5 GHz move skipped for now: low benefit (U6 LR 5 GHz only ~17% busy; its retries more likely come from the doorbell at −76 dBm).
+
+**Status:** Still open: recheck 2.4 GHz load 2026-12-13, then U7 Lite 2.4 GHz to Medium; remount the U7 Lite off the floor; maybe Minimum Data Rate on 2.4 GHz after the remount; nanoHD 5 GHz optional.
 
 ---
 
