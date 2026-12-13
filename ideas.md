@@ -11,6 +11,15 @@ Add fresh ideas here; triage moves them into a section below.
 
 <!-- IDEAS GO HERE -->
 
+### WiFi AP Placement and 2.4 GHz Channel Crowding
+*Added: 2026-12-12*
+
+**U7 Lite is lying on the floor** in the primary bedroom corner. It's built for ceiling mounting, so on the floor it points up, away from the doorbell below and the nanoHD in the basement. The nanoHD hears it at only −80 dBm, which is what triggers UniFi's "AP Deployment Density" warning. Getting it onto a ceiling, wall or high shelf is the biggest coverage fix.
+
+**2.4 GHz channel 6 is 72–74% busy** on both the U6 LR and the U7 Pro, and the U6 LR's 2.4 GHz channel picker is greyed out in the UniFi app (cause unknown, maybe a site-wide channel setting). Worth finding out why it's locked and spreading the APs across channels 1/6/11.
+
+**Status:** Observation from the 2026-12-12 session.
+
 ---
 
 ## 🟢 Ready now
