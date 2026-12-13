@@ -22,8 +22,8 @@ Add fresh ideas here; triage moves them into a section below.
 
 **Sweep 2026-12-12 (late evening, ~10 min after the changes, so numbers are noisy):**
 - U7 Lite 2.4 GHz (ch 1) is now the busiest radio: 79% busy, 13 clients, ~37% retries. Most IoT, even living-room Meross plugs, landed on it. Remounting it should help; recheck after a day.
-- nanoHD 5 GHz picked ch 36 on Auto, same as the U6 LR (36 / 80 MHz, the busiest 5 GHz radio, ~36% retries). nanoHD has 0 clients. Fix: pin nanoHD 5 GHz to 132 / 80 MHz (DFS, but clear of the 120–128 airport-weather-radar range; avoid 116 / 80, which overlaps it), or 165 / 20 MHz for no DFS at all.
-- U6 LR is on "High" (26 dBm) on both bands; the other APs are Auto. High 2.4 GHz power makes clients cling to it from far away. Try Medium on 2.4 GHz. (Auto isn't a real step down here: every Auto radio on the site is running at its max power.)
+- nanoHD 5 GHz picked ch 36 on Auto, same as the U6 LR (36 / 80 MHz, the busiest 5 GHz radio, ~36% retries). nanoHD has 0 clients. Fix: pin nanoHD 5 GHz to **165 / 20 MHz**, the only free non-DFS spot (36–48 is the U6 LR's, 149–161 the Flex HD's). 20 MHz is plenty for a 0-client fallback AP.
+- U6 LR is on "High" (26 dBm) on both bands; the other APs are Auto. High 2.4 GHz power makes clients cling to it from far away. Try Medium on 2.4 GHz. (Auto isn't a real step down here: every Auto radio on the site is running at its max power.) Then, a day later, the same on the U7 Lite's 2.4 GHz, one AP at a time so the effect of each is visible.
 - Main SSID has Fast Roaming (802.11r) on but BSS Transition (802.11v) off. Turning on BSS Transition helps phones and laptops roam.
 - Mac-Mini-New is wired (192.168.1.225) **and** on the IoT Wi-Fi (192.168.16.252), which bridges main LAN and IoT VLAN. Turn its Wi-Fi off.
 - Trunk Switch (US16P150) has a firmware update waiting. Do it at a quiet time: every wired device and AP blips.
