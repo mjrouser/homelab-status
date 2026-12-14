@@ -46,6 +46,11 @@ Add fresh ideas here; triage moves them into a section below.
 - Meross Smart Garage roamed to the FlexHD: −60 dBm, ch 1, satisfaction 98. But ~52% retries (50522/97541) and it sends at only 6 Mbps while the AP sends to it at 65. That's the "AP/Client signal balance: poor" UniFi shows: the FlexHD (Auto = full power) shouts, the opener's small radio whispers back. Experience stays "excellent" because the opener sends very little data. Turning down the U7 Lite no longer touches it.
 - iPhone 5d:6d is b6:49:14:5c:5d:6d, a private (randomized) Wi-Fi address, hostname just "iPhone", first seen 2026-10-26. UniFi can't say whose; match it in Settings → Wi-Fi → (i) → Private Wi-Fi Address. Now on U7 Pro 6 GHz at −73, satisfaction 100.
 
+- iPhone 5d:6d is Matt's iPhone 18 Pro. At night it sits 2–3 ft from the U7 Lite but grabs the U7 Pro's 6 GHz, because the U7 Lite has no 6 GHz radio and iPhones strongly prefer 6 GHz. Optional fix: Minimum RSSI on the U7 Pro's 6 GHz radio. Low priority: the drops happen while the phone sits idle.
+- U7 Lite 2.4 GHz set to Medium by Matt (23 → 14 dBm). Right after: 64% busy (was 75%), 10 clients. Its 5 GHz (ch 100) had 0 clients at that moment.
+- U7 Lite mount: ceiling needs an electrician to run a cable drop in the attic, so likely a wall mount soon instead.
+- Considering: lock the garage opener to the FlexHD (closest AP; the U7 Lite is farthest, through the whole house). Trade-off: no fallback if the FlexHD goes down.
+
 Source: UniFi MCP live reads, stated by Matt 2026-12-13.
 
 ---
