@@ -53,6 +53,15 @@ Add fresh ideas here; triage moves them into a section below.
 
 Source: UniFi MCP live reads, stated by Matt 2026-12-13.
 
+**Recheck 2026-12-14 (~13:00 ET, live, read-only), day after U7 Lite 2.4 GHz → Medium:**
+- U7 Lite 2.4 GHz: 67% busy (was 75%), still 10 clients. Medium moved nobody. 36% of airtime is the AP receiving.
+- Main cause found: the **G6 Instant camera** (90:41:b2:3a:16:40, on Protect's own "UniFi Wireless" SSID) sits on the U7 Lite's 2.4 GHz at −59 and uploads ~100 GB per 39 h ≈ 5.7 Mbps around the clock. One streaming camera, not many clingy clients. Its SSID isn't in the Network app's WLAN list, so the band is controlled from Protect.
+- Other 2.4 GHz: FlexHD 40% (2 clients), U6 LR 38% (3, satisfaction 100). No alarms, no AP reboots. Meross 8 of 8 online.
+- Garage opener stayed on the FlexHD all day (−66, satisfaction 98, roam count unchanged at 2). Lock not needed so far.
+- Correction on the phone: overnight it sat on the **U7 Lite's 5 GHz at −42**, a great signal, and still disconnected ~40 times between 02:00 and 08:00, every 2–20 min, rejoining the same AP within seconds. So it's not weak 6 GHz, and Minimum RSSI would not help. Likely iPhone sleep behavior; harmless unless something overnight fails. 48 disconnects in 24 h; every other client had 2 or fewer.
+
+Source: UniFi MCP live reads, 2026-12-14.
+
 ---
 
 ## 🟢 Ready now
