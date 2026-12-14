@@ -41,6 +41,13 @@ Add fresh ideas here; triage moves them into a section below.
 
 **Status:** Still open: U7 Lite 2.4 GHz to Medium (recommended after this recheck; watch the garage opener); remount the U7 Lite off the floor; maybe Minimum Data Rate on 2.4 GHz after the remount; nanoHD 5 GHz optional; check Mantle Light comes back.
 
+**Follow-up 2026-12-13 (evening, live check):**
+- Mantle Light "drop" was Matt unplugging it (it wasn't responding the night before); plugged back in, online again at −55 dBm on ch 1. Not a Wi-Fi fault.
+- Meross Smart Garage roamed to the FlexHD: −60 dBm, ch 1, satisfaction 98. But ~52% retries (50522/97541) and it sends at only 6 Mbps while the AP sends to it at 65. That's the "AP/Client signal balance: poor" UniFi shows: the FlexHD (Auto = full power) shouts, the opener's small radio whispers back. Experience stays "excellent" because the opener sends very little data. Turning down the U7 Lite no longer touches it.
+- iPhone 5d:6d is b6:49:14:5c:5d:6d, a private (randomized) Wi-Fi address, hostname just "iPhone", first seen 2026-10-26. UniFi can't say whose; match it in Settings → Wi-Fi → (i) → Private Wi-Fi Address. Now on U7 Pro 6 GHz at −73, satisfaction 100.
+
+Source: UniFi MCP live reads, stated by Matt 2026-12-13.
+
 ---
 
 ## 🟢 Ready now
