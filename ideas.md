@@ -172,6 +172,13 @@ Put any device running vendor-managed agents (device management, endpoint securi
 
 *Each entry says what unblocks it.*
 
+### Team Tools Hosted on a Mac Mini
+*Added: 2026-12-15*
+
+Host small internal web apps for the 6–7 person work team on a Mac Mini, reached over Tailscale, instead of handing out desktop apps. Left out of the AGENTS.md language rule (dotfiles#10) on purpose.
+
+**Unblocked by:** IT confirming whether work data (including M&A material) may live on a home machine. If not, the team-hosting approach is off the table for anything that touches deal data.
+
 ### WAN Redundancy — Backup Internet on WAN2
 *Added: 2026-12-08*
 
