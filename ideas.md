@@ -65,6 +65,8 @@ Source: UniFi MCP live reads, stated by Matt 2026-12-13.
 
 - Reconnect test (Matt, ~13:58 ET): camera rejoined in 2 s on the U7 Lite 2.4 GHz again (−60), skipping the U7 Pro 5 ft away and the U7 Lite's own 5 GHz. In the device data, the U7 Pro offers Protect's camera network ("vwire") only on 5/6 GHz, not 2.4. So the camera may only join that network on 2.4 GHz, and the U7 Lite may be the only AP offering it there. **Don't lock it to the U7 Pro blind:** it might not connect at all. Next: look at the camera's Wi-Fi options in the Protect app.
 
+- **Correction (evening):** the reconnect worked. The camera has been on the **U7 Pro 5 GHz (ch 60, −41, 200 Mbps)** since the reconnect. Protect showed it first; the Network app's connect event and client record lagged and said U7 Lite 2.4 GHz. The "2.4 GHz only" theory above was wrong. Result: U7 Lite 2.4 GHz busy 67% → **33%**, its receive share 36% → 0. Locking not needed unless it drifts back. Lesson: right after a change, confirm in Protect (the camera's own view) or wait a few minutes before trusting the Network app.
+
 Source: UniFi MCP live reads, 2026-12-14.
 
 ---
