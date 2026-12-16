@@ -39,7 +39,7 @@ Add fresh ideas here; triage moves them into a section below.
 - MacBookPro .228 now on 5 GHz (ch 60, −57) instead of 2.4.
 - Noisy: iPhone 5d:6d had 34 disconnects + 18 roams, bouncing to 6 GHz on the U7 Pro at −81 to −89 dBm.
 
-**Status:** Still open: U7 Lite 2.4 GHz to Medium (recommended after this recheck; watch the garage opener); remount the U7 Lite off the floor; maybe Minimum Data Rate on 2.4 GHz after the remount; nanoHD 5 GHz optional; check Mantle Light comes back.
+**Status:** Hot spot fixed (G6 Instant now on the U7 Pro 5 GHz and locked there; confirmed 2026-12-16). Still open: wall-mount the U7 Lite off the floor; maybe Minimum Data Rate on 2.4 GHz after the remount; nanoHD 5 GHz optional.
 
 **Follow-up 2026-12-13 (evening, live check):**
 - Mantle Light "drop" was Matt unplugging it (it wasn't responding the night before); plugged back in, online again at −55 dBm on ch 1. Not a Wi-Fi fault.
@@ -68,6 +68,14 @@ Source: UniFi MCP live reads, stated by Matt 2026-12-13.
 - **Correction (evening):** the reconnect worked. The camera has been on the **U7 Pro 5 GHz (ch 60, −41, 200 Mbps)** since the reconnect. Protect showed it first; the Network app's connect event and client record lagged and said U7 Lite 2.4 GHz. The "2.4 GHz only" theory above was wrong. Result: U7 Lite 2.4 GHz busy 67% → **33%**, its receive share 36% → 0. Locking not needed unless it drifts back. Lesson: right after a change, confirm in Protect (the camera's own view) or wait a few minutes before trusting the Network app.
 
 Source: UniFi MCP live reads, 2026-12-14.
+
+**Recheck 2026-12-16 (~10:00 ET, live, read-only), two days after the camera fix:**
+- G6 Instant still on the U7 Pro 5 GHz (ch 60, −41, 200 Mbps, satisfaction 100), connected without a break for ~44 h. Its client record now shows **Lock to AP = U7 Pro** (set since Dec 14; not done by Claude). Trade-off: no fallback if the U7 Pro goes down. One odd "disconnected" event Dec 15 03:46 ET with a blank connect time, but uptime says it never dropped: likely a Network-app bookkeeping glitch.
+- U7 Lite 2.4 GHz: 54% busy (33% on Dec 14), 8 clients, but its own traffic is only 14% (tx 12, rx 2); the rest is other networks/APs on ch 1. Not the camera. U6 LR 2.4 GHz 58% (own 7%), FlexHD 2.4 GHz 30%, U7 Pro 5 GHz 11%. Single mid-morning snapshot, so neighbor noise is likely.
+- Meross 8 of 8 online, none disconnected in 48 h. Garage opener still on the FlexHD (−63).
+- No alarms, no AP reboots (uptimes match the Dec 12 firmware), no channel changes. No IoT client disconnected more than 3 times in 48 h.
+
+Source: UniFi MCP live reads, 2026-12-16.
 
 ---
 
