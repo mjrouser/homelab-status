@@ -11,6 +11,13 @@ Add fresh ideas here; triage moves them into a section below.
 
 <!-- IDEAS GO HERE -->
 
+### Log2RAM on the Pi-hole Pis
+*Added: 2026-12-17*
+
+Explore Log2RAM on pihole1 (Pi 4) and pihole2 (Pi 3B). It keeps `/var/log` in RAM and writes it to the SD card on a schedule, which cuts constant small log writes. Why: both nodes died in September with suspected SD card corruption, so lowering card wear is worth a look. Questions to settle: does it play well with Pi-hole's own long-term query database (`/etc/pihole/pihole-FTL.db`, not under `/var/log`), and what logs are lost on an unclean power-off (pairs with the NUT shutdown idea).
+
+**Status:** Idea.
+
 ### WiFi AP Placement and 2.4 GHz Channel Crowding
 *Added: 2026-12-12*
 
